@@ -2,6 +2,9 @@
 
 Sistema de escritorio para gestionar las citas de clientes, hecho en **Java (Swing)** con una base de datos **SQLite**.
 
+📄 **[Documento del proyecto: características generales, objetivos, base de datos y guía de uso](Documento_Proyecto.md)**
+🗄️ **[Script de la base de datos](script_bd.sql)**
+
 ## Funcionalidades
 
 - **Inicio de sesión** con usuario y contraseña.
