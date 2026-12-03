@@ -1,0 +1,13 @@
+# Carpetas generadas por NetBeans/Ant
+/build/
+/dist/
+nbproject/private/
+
+# Archivos compilados
+*.class
+
+# Base de datos local (la app la crea sola al iniciar)
+*.db
+
+# Reportes PDF generados al usar la app
+*.pdf
